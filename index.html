@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Une petite surprise pour toi ❤️</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: Georgia, serif;
+  background:linear-gradient(135deg,#f5e6dc,#ead4c8,#f8eee8);
+  min-height:100vh; color:#654b43; overflow-x:hidden;
+}
+.page {
+  min-height:100vh; display:flex; justify-content:center;
+  align-items:center; padding:25px;
+}
+.welcome,.surprise { text-align:center; max-width:600px; width:100%; }
+.small-title { letter-spacing:4px; font-size:12px; color:#a47b68; margin-bottom:25px; }
+h1 { font-size:34px; font-weight:normal; margin-bottom:15px; color:#755449; }
+.intro { font-size:16px; line-height:1.8; margin-bottom:30px; }
+.envelope { font-size:85px; margin:20px 0; animation:float 2s infinite ease-in-out; }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+button {
+  background:#a87969; color:white; border:0; padding:14px 28px;
+  border-radius:30px; font-size:15px; font-family:Georgia,serif;
+  cursor:pointer; margin-top:15px; transition:.3s;
+}
+button:hover { background:#80594e; transform:scale(1.04); }
+#letterPage,#surprisePage { display:none; }
+.letter {
+  display:none; max-width:650px; width:100%; background:#fffaf5;
+  padding:40px; border-radius:12px; border:1px solid #ead8ca;
+  box-shadow:0 10px 35px #9d796333; line-height:1.9;
+  animation:appear 1s; position:relative;
+}
+.letter::before { content:"✧"; position:absolute; top:12px; right:18px; color:#c6a36b; font-size:25px; }
+.letter h2 { text-align:center; font-weight:normal; color:#a87969; margin-bottom:25px; font-size:28px; }
+.letter p { margin-bottom:17px; font-size:16px; }
+.date { text-align:center; color:#b18b76; letter-spacing:3px; font-size:12px; margin-bottom:15px; }
+.last-line { text-align:center; margin-top:30px; }
+.last-line p { color:#9b7568; font-style:italic; }
+.surprise { display:none; animation:appear 1.2s; }
+.surprise h2 { font-size:30px; font-weight:normal; margin-bottom:15px; color:#80594e; }
+.surprise p { line-height:1.8; margin-bottom:22px; font-size:16px; }
+.photo-frame {
+  background:#fffaf5; padding:12px 12px 20px; border:1px solid #ead8ca;
+  box-shadow:0 10px 30px #9d796344; margin:25px auto; max-width:430px;
+  transform:rotate(-1deg);
+}
+.photo-frame img { display:block; width:100%; max-height:500px; object-fit:contain; border-radius:5px; }
+.photo-caption { font-style:italic; color:#a87969; margin-top:15px; font-size:19px; }
+.signature { font-size:25px; color:#a87969; margin-top:30px; font-style:italic; }
+.heart { color:#bd827d; font-size:23px; margin-top:15px; }
+.decoration {
+  color:#c6a36b; font-size:20px; position:fixed;
+  animation:sparkle 3s infinite ease-in-out; pointer-events:none;
+}
+.star1 { top:12%; left:8%; }
+.star2 { top:25%; right:9%; animation-delay:1s; }
+.star3 { bottom:15%; left:12%; animation-delay:2s; }
+.star4 { bottom:25%; right:10%; animation-delay:1.5s; }
+@keyframes sparkle {
+  0%,100% { opacity:.3; transform:scale(.8); }
+  50% { opacity:1; transform:scale(1.2); }
+}
+@keyframes appear {
+  from { opacity:0; transform:translateY(20px); }
+  to { opacity:1; transform:translateY(0); }
+}
+@media(max-width:600px) {
+  h1 { font-size:27px; }
+  .letter { padding:30px 22px; }
+  .letter p { font-size:15px; }
+  .surprise h2 { font-size:25px; }
+}
+</style>
+</head>
+<body>
+  <div class="decoration star1">✧</div>
+<div class="decoration star2">✦</div>
+<div class="decoration star3">✧</div>
+<div class="decoration star4">✦</div>
+
+<section class="page" id="welcome">
+  <div class="welcome">
+    <div class="small-title">A LITTLE SOMETHING FOR YOU</div>
+    <h1>Une petite surprise pour toi...</h1>
+    <p class="intro">Il y a des occasions qui méritent un peu plus qu'un simple message. Alors cette fois, j'ai préparé quelque chose d'un peu différent. ❤️</p>
+    <div class="envelope">💌</div>
+    <p>Une lettre t'attend...</p>
+    <button onclick="openLetter()">Ouvrir ma lettre</button>
+  </div>
+</section>
+
+<section class="page" id="letterPage">
+  <div class="letter" id="letter">
+    <div class="date">08 DÉCEMBRE 2026 · 23 ANS</div>
+    <h2>Joyeux anniversaire ! ♡</h2>
+    <p>Le temps passe vraiment vite. J'espère que cette nouvelle année sera remplie de belles surprises, de réussite et de beaucoup de bonnes choses .</p>
+    <p>Je te souhaite de voir tes efforts récompensés, de réussir dans tes études et dans tout ce que tu entreprends. Et j'espère vraiment que tu auras l'occasion de réaliser tout ce que tu souhaites. Et même si certaines étapes prennent du temps, ne perds pas confiance en toi. Chaque chose arrive en son temps.</p>
+    <p>J'espère aussi que cette année t'apportera de beaux souvenirs, de bonnes nouvelles et surtout la tranquillité d'esprit. Parce qu'au-delà de la réussite, c'est important de pouvoir profiter de la vie, sourire et apprécier les petites choses.</p>
+    <p>Qu'Allah te préserve, t'accorde une excellente santé Iron Man InshaAllah, mette la baraka dans ton temps et facilite chacun de tes projets. Qu'Il t'ouvre les meilleures portes, éloigne de toi les difficultés et t'accorde ce qui est bon pour toi, ici-bas et dans l'au-delà.</p>
+    <p>Je ne vais pas non plus écrire un roman, sinon tu risques de passer toute ta journée à lire ma lettre. 😂 Mais je voulais vraiment prendre le temps de te souhaiter le meilleur .</p>
+    <p>Profite bien de ta journée, souris beaucoup et surtout, n'oublie pas de remercier Allah pour cette nouvelle année qui commence. J'espère qu'elle sera encore meilleure que la précédente.</p>
+    <div class="last-line">
+      <p>Bon tu pensais vraiment que j'allais terminer comme ça ? 🤭</p>
+      <button onclick="showSurprise()">Une dernière petite chose...</button>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="surprisePage">
+  <div class="surprise" id="surprise">
+    <div class="small-title">ONE LAST SURPRISE ❤️</div>
+    <h2>Alors... tu vois que je n'avais pas oublié ! 😂</h2>
+    <p>Tu m'avais demandé si j'avais oublié ton anniversaire... Eh bien non !  🤭</p>
+    <div class="photo-frame">
+      <img src="photo-de-nous.jpg" alt="Un souvenir de nous deux">
+      <p class="photo-caption">Toi & moi ♡</p>
+    </div>
+    <p>Je voulais te dire je t'aime , mais je continuerais aussi confier ton nom à Allah dans mes Douans car le plus beau des amours est celui qu'on accompagnede prieres❤️ . J'espère que cette petite attention te fera sourire.</p>
+    <p>Encore joyeux anniversaire, Iron Man ! Qu'Allah te garde, te protège et réalise tes plus beaux projets. ❤️</p>
+    <div class="heart">♡</div>
+    <div class="signature">Sunrise ☀️</div>
+  </div>
+</section>
+
+<script>
+function openLetter() {
+  document.getElementById("welcome").style.display="none";
+  document.getElementById("letterPage").style.display="flex";
+  document.getElementById("letter").style.display="block";
+  window.scrollTo(0,0);
+}
+function showSurprise() {
+  document.getElementById("letterPage").style.display="none";
+  document.getElementById("surprisePage").style.display="flex";
+  document.getElementById("surprise").style.display="block";
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
